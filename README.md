@@ -1,6 +1,6 @@
 # runpod-comfyui-all
 
-ComfyUI (dernière stable, v0.47.2) sur [runpod-comfyui-base](../runpod-comfyui-base),
+ComfyUI (dernière stable, v0.48.2) sur [runpod-comfyui-base](../runpod-comfyui-base),
 pour RunPod sur n'importe quel GPU NVIDIA **Ampere** (A100, A40, RTX A6000, RTX 3090),
 **Ada Lovelace** (RTX 4090, RTX 6000 Ada, L40S) ou **Blackwell** (RTX PRO 6000, RTX 5090).
 Variante multi-architecture de [runpod-comfy-blackwell](../runpod-comfy-blackwell) : même
@@ -18,7 +18,7 @@ démarre vite, à chaque fois. Voir `deploy/` pour tout le cycle de vie via l'AP
 runpod-comfyui-base (CUDA 13.2 / PyTorch 2.14.1 / SageAttention sm_80/86/89/120)
         │
         ▼
-runpod-comfyui-all (ComfyUI v0.47.2 + Manager intégré (--enable-manager) + panneau Profils)
+runpod-comfyui-all (ComfyUI v0.48.2 + Manager intégré (--enable-manager) + panneau Profils)
         │
         ▼  (au démarrage du pod)
 Network Volume RunPod           →  ComfyUI/{models,input,output,user}
@@ -192,7 +192,7 @@ git tag v1.0.1 && git push origin v1.0.1
 ```
 
 La version de l'image (`IMAGE_VERSION`) est affichée en tête des logs du pod
-(`>> Image runpod-comfyui-all 1.0.1 (ComfyUI v0.47.2)`) ; la version de ComfyUI est aussi
+(`>> Image runpod-comfyui-all 1.0.1 (ComfyUI v0.48.2)`) ; la version de ComfyUI est aussi
 dans le label `comfyui.version` de l'image.
 
 ## Lancer un pod avec le CLI RunPod

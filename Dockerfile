@@ -7,7 +7,7 @@
 # démarrage (voir ../deploy et scripts/).
 # C'est ce qui garde l'image légère et le pull rapide à la création du pod.
 ARG BASE_IMAGE=runpod-comfyui-base:latest
-ARG COMFYUI_VERSION=v0.47.2
+ARG COMFYUI_VERSION=v0.48.2
 
 FROM ${BASE_IMAGE}
 ARG COMFYUI_VERSION
